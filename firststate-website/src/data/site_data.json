@@ -1,0 +1,245 @@
+{
+  "company": {
+    "name": "首域科技（杭州）有限公司",
+    "copyright": "版权所有 © 2019-2024 首域科技（杭州）有限公司",
+    "description": "首域科技专注于烟草、电力、卫星等高端前沿行业，依托工业大数据和人工智能技术，致力于为客户提供设备故障预测、专家系统、边缘计算及节能解决方案。",
+    "address": "浙江省杭州市临平区临平商会大厦B座5楼",
+    "phone": "0571-88772507",
+    "fax": "0571-88772507",
+    "email": "hr@firststate.com.cn",
+    "social": {
+      "wechat": "assets/wechat-qr.png"
+    }
+  },
+  "nav": [
+    { "name": "首页", "link": "/" },
+    { "name": "产品及解决方案", "link": "/products", "children": [
+      { "name": "智联孪生", "link": "/products/twin" },
+      { "name": "智联传感", "link": "/products/sensor" },
+      { "name": "智联智控", "link": "/products/control" },
+      { "name": "智联图谱", "link": "/products/graph" }
+    ]},
+    { "name": "行业案例", "link": "/industries", "children": [
+      { "name": "烟草行业", "link": "/industries/tobacco" },
+      { "name": "航运行业", "link": "/industries/shipping" },
+      { "name": "汽车行业", "link": "/industries/automotive" },
+      { "name": "石油行业", "link": "/industries/oil" },
+      { "name": "其他行业", "link": "/industries/others" }
+    ]},
+    { "name": "关于我们", "link": "/about", "children": [
+      { "name": "公司简介", "link": "/about/intro" },
+      { "name": "发展历程", "link": "/about/history" },
+      { "name": "资质荣誉", "link": "/about/honors" }
+    ]},
+    { "name": "新闻动态", "link": "/news" },
+    { "name": "联系我们", "link": "/contact" }
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop",
+      "title": "致力于成为工业智能领域国内外知名的\n高端装备及数据增值服务提供商",
+      "subtitle": "【激活数据 · 智造未来】",
+      "link": "/products",
+      "buttonText": "探索解决方案"
+    },
+    {
+      "id": 2,
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop",
+      "title": "创新打造智慧工厂 助力企业智能产业化升级",
+      "subtitle": "【激活数据 · 智造未来】",
+      "link": "/products#twin",
+      "buttonText": "了解智联孪生"
+    }
+  ],
+  "products": [
+    {
+      "id": "twin",
+      "name": "智联孪生",
+      "title": "SageLink Twin 数字孪生平台",
+      "description": "基于 SageLink 工业智能平台的核心组件，构建高保真数字孪生体。支持多物理场仿真与实时数据驱动，实现设备状态的实时映射与预测性维护。集成 DeepSeek 大模型能力，支持自然语言交互式设备诊断。",
+      "image": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?q=80&w=2070&auto=format&fit=crop",
+      "features": ["高保真 3D 可视化", "虚实同步低延迟", "全生命周期管理", "DeepSeek 智能交互"]
+    },
+    {
+      "id": "sensor",
+      "name": "智联传感",
+      "title": "SageLink Sensor 智能传感网络",
+      "description": "新一代工业物联网传感解决方案。支持多协议异构设备接入，具备边缘计算能力，实现数据的就地处理与清洗。高精度传感器阵列，精准捕捉设备微小振动与温度变化。",
+      "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2070&auto=format&fit=crop",
+      "features": ["多协议边缘网关", "微秒级数据采集", "边缘智能分析", "即插即用部署"]
+    },
+    {
+      "id": "control",
+      "name": "智联智控",
+      "title": "SageLink Control 智能控制系统",
+      "description": "融合 AI 算法的自适应控制系统。通过深度强化学习优化控制参数，显著提升设备运行稳定性与能效。广泛应用于烟草包装机、精密制造产线等场景。",
+      "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?q=80&w=2095&auto=format&fit=crop",
+      "features": ["AI 自适应PID", "能效最优控制", "多变量解耦", "毫秒级响应"]
+    },
+    {
+      "id": "graph",
+      "name": "智联图谱",
+      "title": "SageLink Graph 工业知识图谱",
+      "description": "沉淀行业专家经验，构建工业领域的“最强大脑”。结合 DeepSeek 大模型，实现故障根因分析、维修方案推荐及知识推理。将隐性经验转化为显性资产。",
+      "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?q=80&w=2076&auto=format&fit=crop",
+      "features": ["故障根因推理", "维修知识推荐", "自然语言查询", "专家经验数字化"]
+    }
+  ],
+  "industries": [
+    {
+      "id": "tobacco",
+      "name": "烟草行业",
+      "desc": "基于DeepSeek大模型的包装机故障诊断专家系统，提升设备综合效率(OEE)",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=2070&auto=format&fit=crop",
+      "color": "bg-blue-300",
+      "span": "col-span-1 row-span-1"
+    },
+    {
+      "id": "shipping",
+      "name": "航运行业",
+      "desc": "船舶设备健康管理与远程运维，保障远洋航行安全",
+      "image": "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=2070&auto=format&fit=crop",
+      "color": "bg-blue-400",
+      "span": "col-span-1 row-span-2"
+    },
+    {
+      "id": "automotive",
+      "name": "汽车行业",
+      "desc": "生产线智能智控与能效优化，助力精益制造",
+      "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=2074&auto=format&fit=crop",
+      "color": "bg-blue-500",
+      "span": "col-span-1 row-span-1"
+    },
+    {
+      "id": "oil",
+      "name": "石油行业",
+      "desc": "油气管网智能传感与安全监测，预防安全事故",
+      "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=2070&auto=format&fit=crop",
+      "color": "bg-blue-600",
+      "span": "col-span-1 row-span-1"
+    },
+    {
+      "id": "others",
+      "name": "其他行业",
+      "desc": "广泛应用于电力、环保等更多领域的数字化转型",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop",
+      "color": "bg-blue-700",
+      "span": "col-span-1 row-span-1"
+    }
+  ],
+  "industry_details": {
+    "tobacco": {
+      "title": "烟草行业智能运维解决方案",
+      "subtitle": "首域携手 DeepSeek 打造包装机故障诊断“最强大脑”",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=2070&auto=format&fit=crop",
+      "content": "深耕烟草行业数年，首域烟草包装机故障诊断专家系统已成功部署至多家卷烟厂。2025年，系统全面接入 DeepSeek 技术，构建行业专属知识库，实现“分钟级诊断”与“预测性维护”。",
+      "highlights": [
+        { "title": "DeepSeek 赋能", "desc": "故障诊断精准度提升 60%，自动解析行业术语，直接输出解决方案。" },
+        { "title": "预测性维护", "desc": "提前 3-7 天预警高发故障，大幅降低意外停机率。" },
+        { "title": "全链路数字化", "desc": "实时生成设备健康度评分，与 MES/ERP 系统无缝对接，实现工单自动化。" },
+        { "title": "知识库动态进化", "desc": "实时学习最新故障模式，拒绝“过时答案”。" }
+      ]
+    },
+    "shipping": {
+      "title": "航运行业智慧船舶解决方案",
+      "subtitle": "智联孪生助力船舶设备全生命周期管理",
+      "image": "https://images.unsplash.com/photo-1494412574643-35d324698420?q=80&w=2070&auto=format&fit=crop",
+      "content": "针对远洋船舶设备维护难、专家资源稀缺的痛点，首域科技提供基于卫星通信的远程运维与健康管理系统。",
+      "highlights": [
+        { "title": "远程监控", "desc": "通过边缘计算网关，实时回传关键设备数据。" },
+        { "title": "故障预警", "desc": "AI 模型分析主机、发电机组运行状态，提前发现异常。" },
+        { "title": "专家支持", "desc": "岸基专家系统辅助船员进行故障排查与维修。" }
+      ]
+    },
+    "automotive": {
+      "title": "汽车制造智能智控解决方案",
+      "subtitle": "大数据驱动的生产线能效优化与质量控制",
+      "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=2074&auto=format&fit=crop",
+      "content": "面向汽车整车及零部件制造企业，提供产线能耗分析与工艺参数智能优化服务。",
+      "highlights": [
+        { "title": "能耗降低", "desc": "基于大数据分析，优化设备启停策略，降低能源成本。" },
+        { "title": "质量追溯", "desc": "全流程数据采集，实现产品质量的精细化追溯。" },
+        { "title": "工艺优化", "desc": "AI 算法推荐最佳工艺参数，提升良品率。" }
+      ]
+    },
+    "oil": {
+      "title": "石油石化安全监测解决方案",
+      "subtitle": "智联传感构建油气管网安全防护网",
+      "image": "https://images.unsplash.com/photo-1516937941348-c09645f31e88?q=80&w=2070&auto=format&fit=crop",
+      "content": "利用高性能传感器与边缘计算技术，对油气管网、炼化设备进行全天候安全监测。",
+      "highlights": [
+        { "title": "泄漏监测", "desc": "高灵敏度传感器实时监测微小泄漏，保障生产安全。" },
+        { "title": "设备体检", "desc": "对大型压缩机、泵组进行振动分析与故障诊断。" },
+        { "title": "环境感知", "desc": "集成多维环境数据，实现厂区环境智能预警。" }
+      ]
+    },
+    "others": {
+      "title": "多行业数字化转型赋能",
+      "subtitle": "电力、环保、智慧城市的智能化实践",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop",
+      "content": "首域科技的技术方案具有广泛的适用性，已在电力巡检、环保监测、智慧园区等领域落地应用。",
+      "highlights": [
+        { "title": "电力巡检", "desc": "无人机+AI 识别，提升输电线路巡检效率。" },
+        { "title": "环保监测", "desc": "工业废气废水排放的实时监控与合规性分析。" },
+        { "title": "智慧园区", "desc": "基于数字孪生的园区综合管理平台。" }
+      ]
+    }
+  },
+  "about": {
+    "intro": "首域科技是一家以“智能+”为核心，深耕于“新基建”时代“互联网制造、工业互联”领域，依托工业大数据和人工智能技术助力传统制造业转型升级的高产机。公司核心管理人员均来自于世界500强及阿里等互联网巨头，国家级海外高层次人才引进专家1名成员。其核心技术团队汇聚了国内外顶尖高校、科研机构博士、硕士人才。团队博士占比50%以上，具有丰富的海外留学、工作背景，及工业大数据与人工智能行业/领域的产学研合作关系。\n\n我们的愿景是成为国内领先的可信赖工业互联网平台、系统集成、智慧城市提供商。公司业务涵盖：大数据挖掘及决策支持、工业、通信、电力、交通、医疗等10+重点行业与解决方案。",
+    "intro_highlights": ["智能+", "工业互联", "国家高新"],
+    "culture": [
+      { "name": "务实", "en": "Pragmatic", "color": "bg-gray-500" },
+      { "name": "创新", "en": "Innovation", "color": "bg-blue-600" },
+      { "name": "共融", "en": "Communion", "color": "bg-blue-400" },
+      { "name": "深远", "en": "Far-reaching", "color": "bg-blue-300" }
+    ],
+    "vision": {
+      "title": "公司愿景",
+      "subtitle": "我们服务于中国的工业企业",
+      "desc": "公司通过顶尖的大数据、建模算法、专家系统，结合无人机/机器视觉等技术，固化业务、产线逻辑与知识，挖掘数据的价值，实现真正的工业智能。",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+    },
+    "history": [
+      { 
+        "year": "2023", 
+        "title": "体系完善与持续创新", 
+        "desc": "通过ISO9001、ISO27001、ISO45001三大管理体系认证，标志着公司在质量、信息安全及职业健康管理方面达到国际标准。" 
+      },
+      { 
+        "year": "2022", 
+        "title": "商业落地与规模化", 
+        "desc": "智联孪生平台在烟草、电力行业成功落地，打造多个标杆项目，实现从技术研发到商业应用的跨越。" 
+      },
+      { 
+        "year": "2021", 
+        "title": "行业认可与资质认定", 
+        "desc": "荣获中国工业互联网大赛东部赛区二等奖，并通过“国家高新技术企业”认定，技术实力获得国家级认可。" 
+      },
+      { 
+        "year": "2020", 
+        "title": "技术突破与人才引进", 
+        "desc": "发布首款智联传感设备，获得杭州市“115”引智计划支持，引入多位海内外高层次人才。" 
+      },
+      { 
+        "year": "2019", 
+        "title": "扬帆起航", 
+        "desc": "首域科技正式成立，确立以工业互联网与人工智能为核心的战略方向，开启智能化探索之路。" 
+      }
+    ],
+    "honors": [
+      { "title": "国家级高新技术企业", "subtitle": "国家科技部认定", "icon": "Award", "color": "text-red-500", "bg": "bg-red-50" },
+      { "title": "ISO 9001", "subtitle": "质量管理体系认证", "icon": "ShieldCheck", "color": "text-blue-500", "bg": "bg-blue-50" },
+      { "title": "ISO 27001", "subtitle": "信息安全管理体系认证", "icon": "Lock", "color": "text-green-500", "bg": "bg-green-50" },
+      { "title": "ISO 45001", "subtitle": "职业健康安全管理体系认证", "icon": "HardHat", "color": "text-orange-500", "bg": "bg-orange-50" },
+      { "title": "软件企业认证", "subtitle": "双软企业认证", "icon": "FileCode", "color": "text-purple-500", "bg": "bg-purple-50" },
+      { "title": "20+ 项专利", "subtitle": "发明专利与软著", "icon": "Lightbulb", "color": "text-teal-500", "bg": "bg-teal-50" }
+    ]
+  },
+  "news": [
+    { "id": 1, "title": "首域科技荣获2023年度工业互联网创新奖", "date": "2023-12-15", "summary": "凭借在智联孪生领域的卓越表现，首域科技再次获得行业认可..." },
+    { "id": 2, "title": "与某大型电力集团达成战略合作", "date": "2023-10-20", "summary": "双方将共同推进电力设备预测性维护系统的建设..." },
+    { "id": 3, "title": "首域科技参加2023世界人工智能大会", "date": "2023-07-08", "summary": "展示最新一代边缘计算设备与工业知识图谱解决方案..." }
+  ]
+}
