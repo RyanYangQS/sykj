@@ -19,6 +19,13 @@ const handleScroll = () => {
   isScrolled.value = window.scrollY > 20
 }
 
+const isActive = (item) => {
+  if (item.link === '/') {
+    return route.path === '/'
+  }
+  return route.path.startsWith(item.link)
+}
+
 onMounted(() => {
   window.addEventListener('scroll', handleScroll)
 })
@@ -51,7 +58,8 @@ onUnmounted(() => {
             <div class="relative group px-4 py-2">
               <router-link 
                 :to="item.link" 
-                class="font-medium text-sm transition-colors duration-200 relative z-10 text-text-primary group-hover:text-primary-600 flex items-center"
+                class="font-medium text-sm transition-colors duration-200 relative z-10 flex items-center"
+                :class="[isActive(item) ? 'text-primary-600 font-bold' : 'text-text-primary group-hover:text-primary-600']"
               >
                 {{ item.name }}
                 <!-- Chevron for dropdown -->
@@ -60,7 +68,8 @@ onUnmounted(() => {
               
               <!-- Hover effect line -->
               <div 
-                class="absolute bottom-0 left-0 w-full h-0.5 bg-primary-500 transform scale-x-0 group-hover:scale-x-50 transition-transform duration-300 origin-center"
+                class="absolute bottom-0 left-0 w-full h-0.5 bg-primary-500 transform transition-transform duration-300 origin-center"
+                :class="[isActive(item) ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-50']"
               ></div>
 
               <!-- Dropdown Menu -->
