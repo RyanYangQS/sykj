@@ -27,9 +27,9 @@
       { "name": "其他行业", "link": "/industries/others" }
     ]},
     { "name": "关于我们", "link": "/about", "children": [
-      { "name": "公司简介", "link": "/about/intro" },
-      { "name": "发展历程", "link": "/about/history" },
-      { "name": "资质荣誉", "link": "/about/honors" }
+      { "name": "公司简介", "link": "/about#intro" },
+      { "name": "发展历程", "link": "/about#history" },
+      { "name": "资质荣誉", "link": "/about#honors" }
     ]},
     { "name": "新闻动态", "link": "/news" },
     { "name": "联系我们", "link": "/contact" }
@@ -235,6 +235,107 @@
       { "title": "ISO 45001", "subtitle": "职业健康安全管理体系认证", "icon": "HardHat", "color": "text-orange-500", "bg": "bg-orange-50" },
       { "title": "软件企业认证", "subtitle": "双软企业认证", "icon": "FileCode", "color": "text-purple-500", "bg": "bg-purple-50" },
       { "title": "20+ 项专利", "subtitle": "发明专利与软著", "icon": "Lightbulb", "color": "text-teal-500", "bg": "bg-teal-50" }
+    ],
+    "honor_wall": [
+      {
+        "id": 1,
+        "title": "国家高新技术企业证书",
+        "image": "/images/honors/honor_1.jpg"
+      },
+      {
+        "id": 2,
+        "title": "ISO 9001 质量管理体系认证",
+        "image": "/images/honors/honor_2.jpg"
+      },
+      {
+        "id": 3,
+        "title": "ISO 27001 信息安全管理认证",
+        "image": "/images/honors/honor_3.jpg"
+      },
+      {
+        "id": 4,
+        "title": "中国工业大数据创新发展联盟会员单位",
+        "image": "/images/honors/honor_4.png"
+      },
+      {
+        "id": 5,
+        "title": "2022年全国制造业关键过程能力提升优秀案例",
+        "image": "/images/honors/honor_5.png"
+      },
+      {
+        "id": 6,
+        "title": "计算机软件著作权登记证书-智联孪生平台",
+        "image": "/images/honors/honor_6.png"
+      },
+      {
+        "id": 7,
+        "title": "发明专利：一种基于边缘计算的工业数据采集方法",
+        "image": "/images/honors/honor_7.png"
+      },
+      {
+        "id": 8,
+        "title": "浙江省科技型中小企业证书",
+        "image": "/images/honors/honor_8.png"
+      },
+      {
+        "id": 9,
+        "title": "首域科技商标注册证",
+        "image": "/images/honors/honor_9.png"
+      }
+    ],
+    "team": [
+      {
+        "id": 1,
+        "name": "黄金",
+        "title": "联合创始人 CEO",
+        "desc": "曾任国内中小板上市公司（新世纪：002280）早期创始合伙人、高管。创建和成功开拓全国十多个省份烟草和电力行业良好经营业绩为公司资本获得极好投资回报。",
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "id": 2,
+        "name": "郑先隽 教授",
+        "title": "博士 联合创始人 首席科学家",
+        "desc": "美国伊利诺领大学香槟分校博士、清华大学幸福科技实验室(H+Lab)学术主任，北师大用户体验(UX)专业行业导师。主要研究方向是人工智能与用户体验、人机关系和行为与大数据。",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "id": 3,
+        "name": "魏东 博士",
+        "title": "首席专家",
+        "desc": "魏东博士于清华大学和美国新泽西理工获学士、硕士和博士学位。从事工业自动化，网络安全，智能电网方面工作20余年。",
+        "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "id": 4,
+        "name": "宋震 博士",
+        "title": "联合创始人",
+        "desc": "美国宾夕法尼亚州立大学获得电气和计算机工程博士。技术专长包括：故障检测和诊断，机器学习、建筑自动化、能源管理、最优控制、模拟和工业自动化。拥有50多个出版物，包括专利、会议和期刊论文、书籍章节，斯普林格出版的专著。",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "id": 5,
+        "name": "周成林 博士",
+        "title": "研发总监",
+        "desc": "清华大学本科、博士，专业方向为化学工程与工业生物工程、化学工程与工艺，杭州市高层次人才。以一作身份发表高水平SCI论文5篇，荣获清华大学博士生论坛学术报告优奖。",
+        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "id": 6,
+        "name": "方形 博士",
+        "title": "梦宇三维技术 创始人总经理",
+        "desc": "曾任西门子公司美国研究院3D技术资深科学家和研发部主任，负责公司美国研究院在工业数字制造（工业 4.0）、3D打印应用、3D仿真技术等最新领域里的科技创新。方形博士已获110项国际专利，包括64项美国发明专利。",
+        "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop"
+      }
+    ],
+    "partners": [
+      { "id": 1, "name": "中国烟草", "logo": "https://upload.wikimedia.org/wikipedia/zh/a/ac/China_Tobacco_Logo.svg" },
+      { "id": 2, "name": "清华大学", "logo": "https://upload.wikimedia.org/wikipedia/zh/thumb/d/db/Tsinghua_University_Logo.svg/1200px-Tsinghua_University_Logo.svg.png" },
+      { "id": 3, "name": "郑州烟草研究院", "logo": "https://dummyimage.com/200x80/f8f9fa/1f2937&text=CNTC+Research" },
+      { "id": 4, "name": "西门子", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Siemens-logo.svg/2560px-Siemens-logo.svg.png" },
+      { "id": 5, "name": "杭州电子科技大学", "logo": "https://dummyimage.com/200x80/f8f9fa/1f2937&text=HDU" },
+      { "id": 6, "name": "浙江工业大学", "logo": "https://dummyimage.com/200x80/f8f9fa/1f2937&text=ZJUT" },
+      { "id": 7, "name": "国机集团", "logo": "https://dummyimage.com/200x80/f8f9fa/1f2937&text=SINOMACH" },
+      { "id": 8, "name": "FOXCONN", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Foxconn_icon.svg/2560px-Foxconn_icon.svg.png" }
     ]
   },
   "news": [

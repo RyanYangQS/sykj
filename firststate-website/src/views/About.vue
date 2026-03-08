@@ -1,6 +1,7 @@
 <script setup>
 import { Award, FileCode, HardHat, Lightbulb, Lock, ShieldCheck } from 'lucide-vue-next';
 import siteData from '../data/site_data.json';
+import HonorWall from './about/HonorWall.vue';
 
 const about = siteData.about
 
@@ -22,7 +23,7 @@ const iconMap = {
     </div>
 
     <!-- Intro -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div id="intro" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
       <div class="flex flex-col lg:flex-row gap-16 items-center">
         <!-- Image Side -->
         <div class="w-full lg:w-1/2">
@@ -124,7 +125,7 @@ const iconMap = {
     </div>
 
     <!-- History Timeline (Vertical Centered) -->
-    <div class="bg-bg-secondary py-24">
+    <div id="history" class="bg-bg-secondary py-24">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 class="text-3xl font-bold text-text-primary mb-16 text-center">发展历程</h2>
         
@@ -170,13 +171,58 @@ const iconMap = {
       </div>
     </div>
 
-    <!-- Honors -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-      <h2 class="text-3xl font-bold text-text-primary mb-4 text-center">资质荣誉</h2>
+    <!-- Team -->
+    <div id="team" class="bg-gray-50 dark:bg-slate-900 py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold text-primary-600 mb-2 uppercase tracking-wider">Our Team</h2>
+          <p class="text-xl text-gray-600 dark:text-gray-300">我们的团队</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div v-for="member in about.team" :key="member.id" class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
+            <div class="flex items-center mb-6">
+              <div class="w-20 h-20 rounded-full overflow-hidden mr-4 border-2 border-primary-100 dark:border-primary-900">
+                <img :src="member.image" :alt="member.name" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" />
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white">{{ member.name }}</h3>
+                <p class="text-primary-600 font-medium text-sm">{{ member.title }}</p>
+              </div>
+            </div>
+            <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed text-justify">
+              {{ member.desc }}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Partners -->
+    <div id="partners" class="py-24 bg-white dark:bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">合作伙伴</h2>
+        <p class="text-gray-500 mb-12">全球战略合作伙伴</p>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div v-for="partner in about.partners" :key="partner.id" class="flex items-center justify-center p-6 bg-gray-50 dark:bg-gray-800 rounded-xl hover:shadow-lg transition-all duration-300 group h-32">
+            <img 
+              :src="partner.logo" 
+              :alt="partner.name" 
+              class="max-h-16 max-w-full filter grayscale group-hover:grayscale-0 opacity-70 group-hover:opacity-100 transition-all duration-300"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Core Certifications (Highlights) -->
+    <div id="honors" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <h2 class="text-3xl font-bold text-text-primary mb-4 text-center">核心资质</h2>
       <p class="text-text-secondary text-center mb-16 max-w-2xl mx-auto">多项国家级认证与行业专利，见证首域科技的技术实力与创新成果。</p>
       
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <div v-for="(honor, index) in about.honors" :key="index" class="bg-white rounded-2xl p-10 shadow-lg flex flex-col items-center justify-center text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1 min-h-[260px] group border border-gray-100">
+        <div v-for="(honor, index) in about.honors" :key="index" class="bg-white rounded-2xl p-10 shadow-lg flex flex-col items-center justify-center text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1 min-h-[260px] group">
           <div class="w-20 h-20 rounded-full flex items-center justify-center mb-8 transition-transform group-hover:scale-110" :class="honor.bg || 'bg-primary-50'">
             <component :is="iconMap[honor.icon] || Award" class="w-10 h-10" :class="honor.color || 'text-primary-500'" />
           </div>
@@ -185,6 +231,9 @@ const iconMap = {
         </div>
       </div>
     </div>
+
+    <!-- Honor Wall (Waterfall) -->
+    <HonorWall />
   </div>
 </template>
 
