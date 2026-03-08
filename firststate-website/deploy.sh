@@ -3,6 +3,9 @@
 # 发生错误时终止
 set -e
 
+# 清理旧的构建文件
+rm -rf dist
+
 # 构建
 npm run build
 
@@ -20,9 +23,7 @@ git checkout -b pages
 git add -A
 git commit -m 'deploy'
 
-# 部署到 https://<USERNAME>.gitee.io/<REPO>
-# git push -f git@gitee.com:RyanYangQS/sykj.git pages
-# 也可以推送到 master 分支的 gh-pages
-git push -f git@gitee.com:RyanYangQS/sykj.git pages:pages
+# 部署到 https://<USERNAME>.github.io/<REPO>
+git push -f git@github.com:RyanYangQS/sykj.git pages:gh-pages
 
 cd -
