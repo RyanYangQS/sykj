@@ -1,0 +1,30 @@
+<svg width="300" height="80" viewBox="0 0 300 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- FST Icon -->
+  <g transform="translate(0, 10)">
+    <!-- F -->
+    <path d="M10 0H50L45 10H15L12 16H40L35 26H10L0 50H15L20 36H10L12 30H22L25 20H10L12 16H10V0Z" fill="#007bff" opacity="0"/> 
+    <!-- Simplified Striped F -->
+    <rect x="0" y="0" width="50" height="6" fill="#0ea5e9"/>
+    <rect x="0" y="11" width="45" height="6" fill="#0ea5e9"/>
+    <rect x="0" y="22" width="25" height="6" fill="#0ea5e9"/>
+    <rect x="0" y="33" width="20" height="6" fill="#0ea5e9"/>
+    <rect x="0" y="44" width="15" height="6" fill="#0ea5e9"/>
+    
+    <!-- S -->
+    <rect x="60" y="0" width="50" height="6" fill="#0ea5e9"/>
+    <rect x="60" y="11" width="25" height="6" fill="#0ea5e9"/>
+    <rect x="60" y="22" width="50" height="6" fill="#0ea5e9"/>
+    <rect x="85" y="33" width="25" height="6" fill="#0ea5e9"/>
+    <rect x="60" y="44" width="50" height="6" fill="#0ea5e9"/>
+
+    <!-- T -->
+    <rect x="120" y="0" width="50" height="6" fill="#0ea5e9"/>
+    <rect x="142" y="11" width="6" height="39" fill="#0ea5e9"/>
+  </g>
+
+  <!-- Text -->
+  <g transform="translate(190, 15)">
+    <text x="0" y="30" font-family="Arial, sans-serif" font-weight="bold" font-size="32" fill="#0ea5e9">首域科技</text>
+    <text x="0" y="55" font-family="Arial, sans-serif" font-size="12" fill="#0284c7" letter-spacing="1">First State Technology</text>
+  </g>
+</svg>
