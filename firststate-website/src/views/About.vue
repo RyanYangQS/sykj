@@ -205,11 +205,11 @@ const iconMap = {
         <p class="text-gray-500 mb-12">全球战略合作伙伴</p>
         
         <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-          <div v-for="partner in about.partners" :key="partner.id" class="flex items-center justify-center p-6 bg-gray-50 dark:bg-gray-800 rounded-xl hover:shadow-lg transition-all duration-300 group h-32">
+          <div v-for="partner in about.partners" :key="partner.id" class="flex items-center justify-center p-4 bg-white dark:bg-gray-800 rounded-xl hover:shadow-lg transition-all duration-300 group h-32 border border-gray-100 dark:border-gray-700 overflow-hidden">
             <img 
               :src="partner.logo" 
               :alt="partner.name" 
-              class="max-h-16 max-w-full filter grayscale group-hover:grayscale-0 opacity-70 group-hover:opacity-100 transition-all duration-300"
+              class="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
             />
           </div>
         </div>
