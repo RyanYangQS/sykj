@@ -328,14 +328,18 @@
       }
     ],
     "partners": [
-      { "id": 1, "name": "中国烟草", "logo": "https://upload.wikimedia.org/wikipedia/zh/a/ac/China_Tobacco_Logo.svg" },
-      { "id": 2, "name": "清华大学", "logo": "https://upload.wikimedia.org/wikipedia/zh/thumb/d/db/Tsinghua_University_Logo.svg/1200px-Tsinghua_University_Logo.svg.png" },
-      { "id": 3, "name": "郑州烟草研究院", "logo": "https://dummyimage.com/200x80/f8f9fa/1f2937&text=CNTC+Research" },
-      { "id": 4, "name": "西门子", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Siemens-logo.svg/2560px-Siemens-logo.svg.png" },
-      { "id": 5, "name": "杭州电子科技大学", "logo": "https://dummyimage.com/200x80/f8f9fa/1f2937&text=HDU" },
-      { "id": 6, "name": "浙江工业大学", "logo": "https://dummyimage.com/200x80/f8f9fa/1f2937&text=ZJUT" },
-      { "id": 7, "name": "国机集团", "logo": "https://dummyimage.com/200x80/f8f9fa/1f2937&text=SINOMACH" },
-      { "id": 8, "name": "FOXCONN", "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Foxconn_icon.svg/2560px-Foxconn_icon.svg.png" }
+      { "id": 1, "name": "中国烟草", "logo": "/images/partners/partner_1.png" },
+      { "id": 2, "name": "清华大学", "logo": "/images/partners/partner_2.png" },
+      { "id": 3, "name": "郑州烟草研究院", "logo": "/images/partners/partner_3.png" },
+      { "id": 4, "name": "西门子", "logo": "/images/partners/partner_4.png" },
+      { "id": 5, "name": "杭州电子科技大学", "logo": "/images/partners/partner_5.png" },
+      { "id": 6, "name": "浙江工业大学", "logo": "/images/partners/partner_6.png" },
+      { "id": 7, "name": "国机集团", "logo": "/images/partners/partner_7.png" },
+      { "id": 8, "name": "FOXCONN", "logo": "/images/partners/partner_8.png" },
+      { "id": 9, "name": "战略合作伙伴", "logo": "/images/partners/partner_9.jpg" },
+      { "id": 10, "name": "战略合作伙伴", "logo": "/images/partners/partner_10.jpg" },
+      { "id": 11, "name": "战略合作伙伴", "logo": "/images/partners/partner_11.jpg" },
+      { "id": 12, "name": "战略合作伙伴", "logo": "/images/partners/partner_12.jpg" }
     ]
   },
   "news": [
