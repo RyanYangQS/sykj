@@ -289,42 +289,42 @@
         "name": "黄金",
         "title": "联合创始人 CEO",
         "desc": "曾任国内中小板上市公司（新世纪：002280）早期创始合伙人、高管。创建和成功开拓全国十多个省份烟草和电力行业良好经营业绩为公司资本获得极好投资回报。",
-        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=400&auto=format&fit=crop"
+        "image": "/images/honors/黄金.png"
       },
       {
         "id": 2,
         "name": "郑先隽 教授",
         "title": "博士 联合创始人 首席科学家",
         "desc": "美国伊利诺领大学香槟分校博士、清华大学幸福科技实验室(H+Lab)学术主任，北师大用户体验(UX)专业行业导师。主要研究方向是人工智能与用户体验、人机关系和行为与大数据。",
-        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop"
+        "image": "/images/honors/郑先隽.png"
       },
       {
         "id": 3,
         "name": "魏东 博士",
         "title": "首席专家",
         "desc": "魏东博士于清华大学和美国新泽西理工获学士、硕士和博士学位。从事工业自动化，网络安全，智能电网方面工作20余年。",
-        "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop"
+        "image": "/images/honors/魏东.jpg"
       },
       {
         "id": 4,
         "name": "宋震 博士",
         "title": "联合创始人",
         "desc": "美国宾夕法尼亚州立大学获得电气和计算机工程博士。技术专长包括：故障检测和诊断，机器学习、建筑自动化、能源管理、最优控制、模拟和工业自动化。拥有50多个出版物，包括专利、会议和期刊论文、书籍章节，斯普林格出版的专著。",
-        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop"
+        "image": "/images/honors/宋震.jpg"
       },
       {
         "id": 5,
         "name": "周成林 博士",
         "title": "研发总监",
         "desc": "清华大学本科、博士，专业方向为化学工程与工业生物工程、化学工程与工艺，杭州市高层次人才。以一作身份发表高水平SCI论文5篇，荣获清华大学博士生论坛学术报告优奖。",
-        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop"
+        "image": "/images/honors/周成林.jpg"
       },
       {
         "id": 6,
-        "name": "方形 博士",
+        "name": "方彤 博士",
         "title": "梦宇三维技术 创始人总经理",
-        "desc": "曾任西门子公司美国研究院3D技术资深科学家和研发部主任，负责公司美国研究院在工业数字制造（工业 4.0）、3D打印应用、3D仿真技术等最新领域里的科技创新。方形博士已获110项国际专利，包括64项美国发明专利。",
-        "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop"
+        "desc": "曾任西门子公司美国研究院3D技术资深科学家和研发部主任，负责公司美国研究院在工业数字制造（工业 4.0）、3D打印应用、3D仿真技术等最新领域里的科技创新。方彤博士已获110项国际专利，包括64项美国发明专利。",
+        "image": "/images/honors/方彤.jpg"
       }
     ],
     "partners": [
