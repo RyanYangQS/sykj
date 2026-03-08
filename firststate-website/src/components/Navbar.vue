@@ -5,6 +5,17 @@ import { useRoute } from 'vue-router'
 import siteData from '../data/site_data.json'
 import ThemeToggle from './ThemeToggle.vue'
 
+const resolvePath = (path) => {
+  if (!path) return ''
+  if (path.startsWith('http') || path.startsWith('//')) return path
+  const basePath = import.meta.env.BASE_URL
+  if (basePath === '/') return path
+  // Remove leading slash if path has it, to avoid double slashes if BASE_URL ends with slash
+  const cleanPath = path.startsWith('/') ? path.slice(1) : path
+  const cleanBase = basePath.endsWith('/') ? basePath : basePath + '/'
+  return `${cleanBase}${cleanPath}`
+}
+
 const isOpen = ref(false)
 const isScrolled = ref(false)
 const route = useRoute()
@@ -46,7 +57,7 @@ onUnmounted(() => {
         <div class="flex-shrink-0 flex items-center group cursor-pointer" @click="$router.push('/')">
           <!-- Logo Image -->
           <img 
-            src="/logo.png" 
+            :src="resolvePath('/logo.png')" 
             alt="首域科技 First State Technology" 
             class="h-10 w-auto object-contain transition-transform duration-300 hover:scale-105"
           />

@@ -1,7 +1,18 @@
 <script setup>
+import { X, ZoomIn } from 'lucide-vue-next'
 import { ref } from 'vue'
 import siteData from '../../data/site_data.json'
-import { X, ZoomIn } from 'lucide-vue-next'
+
+const resolvePath = (path) => {
+  if (!path) return ''
+  if (path.startsWith('http') || path.startsWith('//')) return path
+  const basePath = import.meta.env.BASE_URL
+  if (basePath === '/') return path
+  // Remove leading slash if path has it, to avoid double slashes if BASE_URL ends with slash
+  const cleanPath = path.startsWith('/') ? path.slice(1) : path
+  const cleanBase = basePath.endsWith('/') ? basePath : basePath + '/'
+  return `${cleanBase}${cleanPath}`
+}
 
 const honors = siteData.about.honor_wall
 const selectedImage = ref(null)
@@ -34,7 +45,7 @@ const closeLightbox = () => {
           @click="openLightbox(honor)"
         >
           <img 
-            :src="honor.image" 
+            :src="resolvePath(honor.image)" 
             :alt="honor.title" 
             class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -76,7 +87,7 @@ const closeLightbox = () => {
           @click.stop
         >
           <img 
-            :src="selectedImage.image" 
+            :src="resolvePath(selectedImage.image)" 
             :alt="selectedImage.title" 
             class="max-w-full max-h-[80vh] object-contain rounded-lg shadow-2xl"
           />

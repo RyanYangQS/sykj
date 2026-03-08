@@ -3,6 +3,17 @@ import { Award, FileCode, HardHat, Lightbulb, Lock, ShieldCheck } from 'lucide-v
 import siteData from '../data/site_data.json';
 import HonorWall from './about/HonorWall.vue';
 
+const resolvePath = (path) => {
+  if (!path) return ''
+  if (path.startsWith('http') || path.startsWith('//')) return path
+  const basePath = import.meta.env.BASE_URL
+  if (basePath === '/') return path
+  // Remove leading slash if path has it, to avoid double slashes if BASE_URL ends with slash
+  const cleanPath = path.startsWith('/') ? path.slice(1) : path
+  const cleanBase = basePath.endsWith('/') ? basePath : basePath + '/'
+  return `${cleanBase}${cleanPath}`
+}
+
 const about = siteData.about
 
 // Map icon string names to components
@@ -26,15 +37,14 @@ const iconMap = {
     <div id="intro" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
       <div class="flex flex-col lg:flex-row gap-16 items-center">
         <!-- Image Side -->
-        <div class="w-full lg:w-1/2">
-          <div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3] group">
-            <img 
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" 
-              alt="About FST" 
-              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
-            />
-            <div class="absolute inset-0 bg-primary-900/10 group-hover:bg-transparent transition-colors"></div>
-          </div>
+        <div class="lg:w-1/2 relative h-96 lg:h-[600px] rounded-3xl overflow-hidden shadow-2xl group">
+          <div class="absolute inset-0 bg-gradient-to-tr from-primary-900/40 to-transparent z-10"></div>
+          <img 
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" 
+            alt="Company Building" 
+            class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105"
+          />
+          <!-- Experience Badge -->
         </div>
         
         <!-- Text Side -->
@@ -183,7 +193,7 @@ const iconMap = {
           <div v-for="member in about.team" :key="member.id" class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
             <div class="flex items-center mb-6">
               <div class="w-20 h-20 rounded-full overflow-hidden mr-4 border-2 border-primary-100 dark:border-primary-900">
-                <img :src="member.image" :alt="member.name" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" />
+                <img :src="resolvePath(member.image)" :alt="member.name" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" />
               </div>
               <div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white">{{ member.name }}</h3>
@@ -207,7 +217,7 @@ const iconMap = {
         <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
           <div v-for="partner in about.partners" :key="partner.id" class="flex items-center justify-center p-4 bg-white dark:bg-gray-800 rounded-xl hover:shadow-lg transition-all duration-300 group h-32 border border-gray-100 dark:border-gray-700 overflow-hidden">
             <img 
-              :src="partner.logo" 
+              :src="resolvePath(partner.logo)" 
               :alt="partner.name" 
               class="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
             />

@@ -14,6 +14,18 @@ import { onMounted, onUnmounted, ref, shallowRef } from 'vue'
 import VChart from 'vue-echarts'
 import siteData from '../data/site_data.json'
 
+// Helper function to resolve image paths with base URL
+const resolvePath = (path) => {
+  if (!path) return ''
+  if (path.startsWith('http') || path.startsWith('//')) return path
+  
+  const base = import.meta.env.BASE_URL
+  if (base === '/') return path
+  
+  const cleanPath = path.startsWith('/') ? path.slice(1) : path
+  return `${base}${cleanPath}`
+}
+
 use([CanvasRenderer, LineChart, BarChart, GraphChart, RadarChart, GaugeChart, ScatterChart, GridComponent, TooltipComponent, LegendComponent])
 
 const products = siteData.products
@@ -267,14 +279,17 @@ const getChartOption = (key) => {
           <!-- Background Image with Zoom Effect -->
           <div 
             class="absolute inset-0 bg-cover bg-center animate-ken-burns"
-            :style="{ backgroundImage: `url(${slide.image})` }"
+            :style="{ backgroundImage: `url(${resolvePath(slide.image)})` }"
           ></div>
           
           <!-- Modern Overlay -->
           <div class="absolute inset-0 bg-black/40"></div>
           
           <!-- Animated Grid Pattern -->
-          <div class="absolute inset-0 bg-[url('/grid.svg')] opacity-10 bg-repeat animate-slide-bg"></div>
+          <div 
+            class="absolute inset-0 opacity-10 bg-repeat animate-slide-bg"
+            :style="{ backgroundImage: `url(${resolvePath('/grid.svg')})` }"
+          ></div>
 
           <!-- Content -->
           <div class="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-center text-center pt-20">
@@ -441,7 +456,7 @@ const getChartOption = (key) => {
                 <div class="relative rounded-2xl overflow-hidden aspect-[4/3] shadow-2xl group-hover:shadow-[0_20px_50px_rgba(0,0,0,0.1)] transition-all duration-500">
                   <div class="absolute inset-0 bg-primary-900/10 group-hover:bg-transparent transition-colors z-10"></div>
                   <img 
-                    :src="product.image" 
+                    :src="resolvePath(product.image)" 
                     :alt="product.name"
                     class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
                   />
@@ -487,7 +502,10 @@ const getChartOption = (key) => {
 
     <!-- Industry Cases (Restored) -->
     <section class="py-24 bg-bg-secondary relative overflow-hidden">
-      <div class="absolute inset-0 bg-[url('/grid.svg')] opacity-5"></div>
+      <div 
+        class="absolute inset-0 opacity-5"
+        :style="{ backgroundImage: `url(${resolvePath('/grid.svg')})` }"
+      ></div>
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="text-center mb-16" v-motion-fade-visible>
           <span class="text-primary-600 font-bold tracking-widest uppercase text-sm mb-4 block">Case Studies</span>
@@ -510,7 +528,7 @@ const getChartOption = (key) => {
             <!-- Background Image -->
             <div class="absolute inset-0">
               <img 
-                :src="industry.image" 
+                :src="resolvePath(industry.image)" 
                 :alt="industry.name" 
                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               />

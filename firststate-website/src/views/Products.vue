@@ -4,6 +4,17 @@ import { nextTick, onMounted, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import siteData from '../data/site_data.json';
 
+const resolvePath = (path) => {
+  if (!path) return ''
+  if (path.startsWith('http') || path.startsWith('//')) return path
+  const basePath = import.meta.env.BASE_URL
+  if (basePath === '/') return path
+  // Remove leading slash if path has it, to avoid double slashes if BASE_URL ends with slash
+  const cleanPath = path.startsWith('/') ? path.slice(1) : path
+  const cleanBase = basePath.endsWith('/') ? basePath : basePath + '/'
+  return `${cleanBase}${cleanPath}`
+}
+
 const products = siteData.products
 const route = useRoute()
 
@@ -45,7 +56,7 @@ watch(() => route.params.id, scrollToProduct)
             <div class="rounded-2xl overflow-hidden shadow-2xl shadow-primary-900/10 group relative">
               <div class="aspect-video bg-gray-100 dark:bg-gray-800 relative overflow-hidden">
                 <img 
-                  :src="product.image" 
+                  :src="resolvePath(product.image)" 
                   :alt="product.name" 
                   class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />

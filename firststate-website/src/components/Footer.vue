@@ -2,6 +2,17 @@
 import { Mail, MapPin, Phone } from 'lucide-vue-next';
 import siteData from '../data/site_data.json';
 
+const resolvePath = (path) => {
+  if (!path) return ''
+  if (path.startsWith('http') || path.startsWith('//')) return path
+  const basePath = import.meta.env.BASE_URL
+  if (basePath === '/') return path
+  // Remove leading slash if path has it, to avoid double slashes if BASE_URL ends with slash
+  const cleanPath = path.startsWith('/') ? path.slice(1) : path
+  const cleanBase = basePath.endsWith('/') ? basePath : basePath + '/'
+  return `${cleanBase}${cleanPath}`
+}
+
 const company = siteData.company
 const nav = siteData.nav
 </script>
@@ -16,7 +27,7 @@ const nav = siteData.nav
           <!-- Logo in Footer -->
           <div class="mb-6 bg-white/95 p-3 rounded-lg inline-block">
              <img 
-               src="/logo.png" 
+               :src="resolvePath('/logo.png')" 
                alt="首域科技 First State Technology" 
                class="h-8 w-auto object-contain"
              />
